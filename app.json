@@ -15,22 +15,22 @@
     "ios": {
       "supportsTablet": true
     },
-  "android": {
-  "package": "com.diazgirgani.movielistapp",
-  "adaptiveIcon": {
-    "foregroundImage": "./assets/adaptive-icon.png",
-    "backgroundColor": "#ffffff"
-  },
-  "edgeToEdgeEnabled": true
-},
+    "android": {
+      "package": "com.diazgirgani.movielistapp",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
     "web": {
       "favicon": "./assets/favicon.png"
     },
+    "owner": "diazgirgani",
     "extra": {
       "eas": {
-        "projectId": "c9e27afc-95c8-4eab-a495-99a7274def4b"
+        "projectId": "6fe8c2ab-dd18-4326-a81b-285a530508e1"
       }
-    },
-    "owner": "diazgirgani"
+    }
   }
 }
